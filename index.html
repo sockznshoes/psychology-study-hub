@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A personal independent psychology study hub.">
+<title>The Psychology Department</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="seal">P</span><span>THE PSYCHOLOGY DEPARTMENT<small>INDEPENDENT STUDY • EST. 2026</small></span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#curriculum">Curriculum</a><a href="#planner">Study planner</a><a href="#library">Research library</a><a href="#notebook">Notebook</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="eyebrow">YOUR PERSONAL ACADEMIC COMMONS</div>
+  <h1>Curiosity is a<br><em>research method.</em></h1>
+  <p class="intro">An independent course of study in psychology, neuroscience, development, forensic science, and prevention research.</p>
+  <div class="hero-actions"><a class="button dark" href="#curriculum">Explore the curriculum</a><a class="text-link" href="#planner">Go to this week's plan ↗</a></div>
+  <div class="hero-note"><span>01 / LEARN</span><span>02 / QUESTION</span><span>03 / INVESTIGATE</span></div>
+</section>
+
+<section class="stats" aria-label="Study progress">
+  <div><span class="stat-label">OBJECTIVES COMPLETED</span><strong id="done-count">0 / 15</strong></div>
+  <div><span class="stat-label">CURRICULUM PROGRESS</span><strong id="progress-number">0%</strong></div>
+  <div class="progress-wrap"><div class="progress-track"><div id="progress-bar"></div></div><span id="progress-caption">Your first page is still blank. Let's fill it thoughtfully.</span></div>
+</section>
+
+<section class="section" id="curriculum">
+  <div class="section-heading"><div><div class="eyebrow">THE COURSE CATALOGUE</div><h2>Five departments.<br><em>One connected field.</em></h2></div><p>Work through the foundations at your own pace. Check off objectives as you complete them.</p></div>
+  <div class="course-grid">
+    <article class="course"><div class="course-no">01 / BIOLOGICAL SCIENCES</div><h3>Neuroscience & Biological Psychology</h3><p>Brain systems, neural communication, hormones, cognition, and the biology of behavior.</p><ul class="tasks">
+      <li><label><input type="checkbox" data-task="neurons"> Study neurons, synapses, and neurotransmission</label></li>
+      <li><label><input type="checkbox" data-task="brain"> Learn the major brain systems</label></li>
+      <li><label><input type="checkbox" data-task="bio"> Explore biological explanations of behavior</label></li>
+    </ul></article>
+    <article class="course"><div class="course-no">02 / CLINICAL SCIENCES</div><h3>Clinical Psychology & Psychopathology</h3><p>Psychological disorders, assessment, mechanisms, and evidence-based treatment research.</p><ul class="tasks">
+      <li><label><input type="checkbox" data-task="models"> Compare models of psychopathology</label></li>
+      <li><label><input type="checkbox" data-task="diagnosis"> Explore diagnostic and dimensional approaches</label></li>
+      <li><label><input type="checkbox" data-task="treatment"> Review evidence-based treatment research</label></li>
+    </ul></article>
+    <article class="course"><div class="course-no">03 / DEVELOPMENTAL SCIENCES</div><h3>Developmental Psychopathology</h3><p>How risk, resilience, relationships, and protective factors interact across development.</p><ul class="tasks">
+      <li><label><input type="checkbox" data-task="risk"> Learn risk and protective factors</label></li>
+      <li><label><input type="checkbox" data-task="development"> Study childhood and adolescent development</label></li>
+      <li><label><input type="checkbox" data-task="pathways"> Explore developmental pathways</label></li>
+    </ul></article>
+    <article class="course"><div class="course-no">04 / LAW & BEHAVIOR</div><h3>Forensic Psychology</h3><p>Psychology in legal contexts, assessment, rehabilitation, and research on offending.</p><ul class="tasks">
+      <li><label><input type="checkbox" data-task="assessment"> Study forensic assessment foundations</label></li>
+      <li><label><input type="checkbox" data-task="theories"> Explore theories of offending</label></li>
+      <li><label><input type="checkbox" data-task="rehab"> Review rehabilitation research</label></li>
+    </ul></article>
+    <article class="course"><div class="course-no">05 / METHODS & PREVENTION</div><h3>Research Methods & Prevention Science</h3><p>How evidence is generated, evaluated, replicated, and translated into prevention.</p><ul class="tasks">
+      <li><label><input type="checkbox" data-task="design"> Review research designs and variables</label></li>
+      <li><label><input type="checkbox" data-task="causation"> Learn correlation, causation, and confounding</label></li>
+      <li><label><input type="checkbox" data-task="paper"> Critically evaluate a peer-reviewed paper</label></li>
+    </ul></article>
+  </div>
+</section>
+
+<section class="section tinted" id="planner">
+  <div class="section-heading"><div><div class="eyebrow">FIELD NOTES / FOUR-WEEK CYCLE</div><h2>A plan with<br><em>room to breathe.</em></h2></div><p>A flexible starting sequence. School comes first; move sessions around as needed.</p></div>
+  <div class="week-tabs" role="tablist"><button class="week active" data-week="0">Week 01</button><button class="week" data-week="1">Week 02</button><button class="week" data-week="2">Week 03</button><button class="week" data-week="3">Week 04</button></div>
+  <div class="week-panel" id="week-panel"></div>
+</section>
+
+<section class="section" id="library">
+  <div class="section-heading"><div><div class="eyebrow">THE READING ROOM</div><h2>Research & learning<br><em>resources.</em></h2></div><p>Start with university materials and primary research. Check course availability and article access as you go.</p></div>
+  <div class="resource-grid">
+    <a class="resource" href="https://ocw.mit.edu/" target="_blank" rel="noopener"><span>01 / UNIVERSITY COURSES</span><h3>MIT OpenCourseWare ↗</h3><p>Free course materials, lectures, and structured university learning.</p></a>
+    <a class="resource" href="https://www.youtube.com/@YaleCourses" target="_blank" rel="noopener"><span>02 / FULL LECTURE SERIES</span><h3>Yale Courses ↗</h3><p>University lecture series across psychology and related disciplines.</p></a>
+    <a class="resource" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener"><span>03 / PRIMARY RESEARCH</span><h3>PubMed ↗</h3><p>Search biomedical and behavioral science literature.</p></a>
+    <a class="resource" href="https://scholar.google.com/" target="_blank" rel="noopener"><span>04 / DISCOVERY</span><h3>Google Scholar ↗</h3><p>Find scholarly articles, authors, and citation trails.</p></a>
+    <a class="resource" href="https://publichealth.jhu.edu/research/centers-and-institutes/moore-center-for-the-prevention-of-child-sexual-abuse" target="_blank" rel="noopener"><span>05 / PREVENTION RESEARCH</span><h3>Johns Hopkins Moore Center ↗</h3><p>Research and resources focused on prevention of child sexual abuse.</p></a>
+    <a class="resource" href="https://www.open.edu/openlearn/" target="_blank" rel="noopener"><span>06 / FREE LEARNING</span><h3>OpenLearn ↗</h3><p>Free learning materials from The Open University.</p></a>
+    <a class="resource" href="https://osf.io/" target="_blank" rel="noopener"><span>07 / OPEN SCIENCE</span><h3>Open Science Framework ↗</h3><p>Explore research projects, preregistration, and open-science practices.</p></a>
+    <a class="resource" href="https://www.cdc.gov/violence-prevention/" target="_blank" rel="noopener"><span>08 / PUBLIC HEALTH</span><h3>CDC Violence Prevention ↗</h3><p>Evidence-informed public-health approaches to violence prevention.</p></a>
+  </div>
+</section>
+
+<section class="section tinted" id="notebook">
+  <div class="section-heading"><div><div class="eyebrow">PRIVATE WORKING NOTES</div><h2>The research<br><em>notebook.</em></h2></div><p>Capture questions, concepts, paper summaries, and ideas for future projects. Notes save in this browser on this device.</p></div>
+  <div class="notebook">
+    <label for="notes-title">ENTRY TITLE</label><input id="notes-title" type="text" placeholder="e.g. Questions about prevention science">
+    <label for="notes-body">YOUR NOTES</label><textarea id="notes-body" rows="8" placeholder="Research question:
+
+Interesting concept:
+
+Article / author:
+
+What I learned:
+
+What I want to investigate next:"></textarea>
+    <div class="note-actions"><button class="button dark" id="save-note">Save note</button><span id="save-status" aria-live="polite"></span></div>
+    <div id="saved-notes" class="saved-notes"></div>
+  </div>
+</section>
+</main>
+<footer><span>THE PSYCHOLOGY DEPARTMENT</span><span>Independent study • Built for curiosity</span></footer>
+<script src="script.js"></script>
+</body></html>
